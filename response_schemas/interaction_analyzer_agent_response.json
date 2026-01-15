@@ -1,0 +1,153 @@
+{
+  "agent_name": "Interaction Analyzer Agent",
+  "agent_id": "69695526a5272eccb326b603",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes customer interaction patterns and engagement metrics, returning structured account health data with recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "account_health_score": "number",
+      "engagement_level": "string",
+      "interaction_summary": {
+        "total_interactions": "number",
+        "last_interaction_date": "string",
+        "days_since_last_contact": "number",
+        "avg_response_time_hours": "number"
+      },
+      "pattern_analysis": {
+        "trend": "string",
+        "risk_level": "string",
+        "engagement_quality": "string"
+      },
+      "recommendations": [
+        {
+          "priority": "string",
+          "action": "string",
+          "reasoning": "string"
+        }
+      ],
+      "key_contacts": [
+        {
+          "name": "string",
+          "role": "string",
+          "engagement_score": "number",
+          "last_interaction": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "account_health_score": 72,
+      "engagement_level": "moderately_engaged",
+      "interaction_summary": {
+        "total_interactions": 7,
+        "last_interaction_date": "2024-06-10",
+        "days_since_last_contact": 35,
+        "avg_response_time_hours": 18.7
+      },
+      "pattern_analysis": {
+        "trend": "slightly_declining_engagement",
+        "risk_level": "medium",
+        "engagement_quality": "moderate"
+      },
+      "recommendations": [
+        {
+          "priority": "high",
+          "action": "Initiate follow-up call",
+          "reasoning": "Extended period since last contact; needs direct re-engagement to restore momentum"
+        },
+        {
+          "priority": "medium",
+          "action": "Send value-driven industry update",
+          "reasoning": "Past interactions were positive\u2014sharing relevant developments may spark renewed interest"
+        },
+        {
+          "priority": "low",
+          "action": "Invite to upcoming webinar",
+          "reasoning": "Broader engagement avenue can nurture interest without direct sales pressure"
+        }
+      ],
+      "key_contacts": [
+        {
+          "name": "Emily Chen",
+          "role": "Head of Product",
+          "engagement_score": 82,
+          "last_interaction": "2024-06-10"
+        },
+        {
+          "name": "Carlos Rivera",
+          "role": "IT Director",
+          "engagement_score": 68,
+          "last_interaction": "2024-05-22"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Interaction Analyzer Agent",
+      "timestamp": "2024-07-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T21:09:53.117993",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "account_health_score": 72,
+      "engagement_level": "moderately_engaged",
+      "interaction_summary": {
+        "total_interactions": 7,
+        "last_interaction_date": "2024-06-10",
+        "days_since_last_contact": 35,
+        "avg_response_time_hours": 18.7
+      },
+      "pattern_analysis": {
+        "trend": "slightly_declining_engagement",
+        "risk_level": "medium",
+        "engagement_quality": "moderate"
+      },
+      "recommendations": [
+        {
+          "priority": "high",
+          "action": "Initiate follow-up call",
+          "reasoning": "Extended period since last contact; needs direct re-engagement to restore momentum"
+        },
+        {
+          "priority": "medium",
+          "action": "Send value-driven industry update",
+          "reasoning": "Past interactions were positive\u2014sharing relevant developments may spark renewed interest"
+        },
+        {
+          "priority": "low",
+          "action": "Invite to upcoming webinar",
+          "reasoning": "Broader engagement avenue can nurture interest without direct sales pressure"
+        }
+      ],
+      "key_contacts": [
+        {
+          "name": "Emily Chen",
+          "role": "Head of Product",
+          "engagement_score": 82,
+          "last_interaction": "2024-06-10"
+        },
+        {
+          "name": "Carlos Rivera",
+          "role": "IT Director",
+          "engagement_score": 68,
+          "last_interaction": "2024-05-22"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Interaction Analyzer Agent",
+      "timestamp": "2024-07-15T10:30:00Z"
+    }
+  },
+  "test_passed": true
+}

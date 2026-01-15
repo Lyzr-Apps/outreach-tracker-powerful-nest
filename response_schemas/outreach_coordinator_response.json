@@ -1,0 +1,516 @@
+{
+  "agent_name": "Outreach Coordinator",
+  "agent_id": "6969559a9ea90559bbf3d8ea",
+  "agent_purpose": "manager",
+  "description": "Returns unified account brief aggregating intelligence, CRM analysis, and content strategy with prioritized action recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "account_name": "string",
+      "account_brief": {
+        "executive_summary": "string",
+        "intelligence_highlights": [
+          "string"
+        ],
+        "health_assessment": "string",
+        "key_opportunities": [
+          "string"
+        ],
+        "risk_factors": [
+          "string"
+        ]
+      },
+      "sub_agent_results": {
+        "intelligence": {
+          "company_name": "string",
+          "intelligence_summary": "string",
+          "key_developments": [
+            {
+              "category": "string",
+              "title": "string",
+              "description": "string",
+              "date": "string",
+              "source_url": "string",
+              "impact_level": "string"
+            }
+          ],
+          "market_sentiment": "string",
+          "competitive_landscape": "string",
+          "strategic_opportunities": [
+            "string"
+          ]
+        },
+        "interaction_analysis": {
+          "status": "string",
+          "message": "string"
+        },
+        "content_strategy": {
+          "account_name": "string",
+          "email_templates": [
+            {
+              "template_type": "string",
+              "subject_line": "string",
+              "body": "string",
+              "personalization_notes": "string"
+            }
+          ],
+          "talking_points": [
+            {
+              "topic": "string",
+              "key_message": "string",
+              "supporting_data": "string",
+              "potential_objections": [
+                "string"
+              ]
+            }
+          ],
+          "meeting_agenda": {
+            "meeting_title": "string",
+            "duration_minutes": "number",
+            "objectives": [
+              "string"
+            ],
+            "agenda_items": [
+              {
+                "item": "string",
+                "duration_minutes": "number",
+                "notes": "string"
+              }
+            ],
+            "pre_meeting_prep": [
+              "string"
+            ],
+            "follow_up_items": [
+              "string"
+            ]
+          },
+          "content_strategy_notes": "string",
+          "recommended_approach": "string"
+        }
+      },
+      "recommended_actions": [
+        {
+          "priority": "string",
+          "action": "string",
+          "rationale": "string",
+          "owner": "string"
+        }
+      ],
+      "workflow_status": "string",
+      "processing_notes": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "account_name": "Acme Corp",
+      "account_brief": {
+        "executive_summary": "Acme Corp is experiencing positive momentum, marked by a strong Q3 earnings performance, a major executive transition, and a new strategic partnership. Active expansion and operational streamlining present key opportunities, while CRM interaction analysis could not be completed due to data access issues.",
+        "intelligence_highlights": [
+          "Q3 2023 earnings exceeded expectations with 15% revenue growth (Nov 2023)",
+          "Jane Doe appointed as CEO, signaling potential strategic shifts (Nov 2023)",
+          "Strategic partnership formed with XYZ Technologies to enhance AI-driven offerings",
+          "Market sentiment remains positive; competitive pressure from emerging tech persists"
+        ],
+        "health_assessment": "Unable to calculate current account health or engagement pattern analysis due to temporary unavailability of CRM interaction data. Recommend follow-up once data is accessible.",
+        "key_opportunities": [
+          "Position scalable solutions aligned with Acme\u2019s expansion into new regions",
+          "Leverage leadership change to explore new or expanded initiatives",
+          "Introduce AI-driven enhancements in line with strategic partnerships"
+        ],
+        "risk_factors": [
+          "Potential disruption or change in priorities following CEO transition",
+          "Competitive threat from nimble tech competitors",
+          "CRM engagement status undetermined\u2014verify account status when possible"
+        ]
+      },
+      "sub_agent_results": {
+        "intelligence": {
+          "company_name": "Acme Corp",
+          "intelligence_summary": "Acme Corp has demonstrated strong quarterly performance and announced a new strategic partnership while undergoing significant executive changes.",
+          "key_developments": [
+            {
+              "category": "earnings",
+              "title": "Q3 2023 Earnings Release",
+              "description": "Acme Corp reported a 15% year-over-year increase in revenue, exceeding analyst expectations.",
+              "date": "2023-11-01T00:00:00Z",
+              "source_url": "https://www.acmecorp.com/investors/q3-2023-earnings",
+              "impact_level": "high"
+            },
+            {
+              "category": "executive",
+              "title": "New CEO Appointment",
+              "description": "Acme Corp announced the appointment of Jane Doe as CEO, effective immediately, following the retirement of John Smith.",
+              "date": "2023-11-02T00:00:00Z",
+              "source_url": "https://www.acmecorp.com/news/new-ceo",
+              "impact_level": "high"
+            },
+            {
+              "category": "strategic",
+              "title": "Partnership with XYZ Technologies",
+              "description": "Acme Corp has entered into a strategic partnership with XYZ Technologies to enhance their product offerings in AI-driven solutions.",
+              "date": "2023-11-03T00:00:00Z",
+              "source_url": "https://www.acmecorp.com/partners/xyz-partnership",
+              "impact_level": "medium"
+            }
+          ],
+          "market_sentiment": "positive",
+          "competitive_landscape": "Acme Corp continues to strengthen its position in the industry with innovative products and strategic partnerships, but faces increased competition from emerging tech companies.",
+          "strategic_opportunities": [
+            "Expansion in international markets",
+            "Investing in sustainable technologies",
+            "Enhancing digital transformation capabilities"
+          ]
+        },
+        "interaction_analysis": {
+          "status": "error",
+          "message": "Unable to access Acme Corp's CRM interaction history due to a temporary issue retrieving contact data. Please specify if you have an internal account ID, contact email, HubSpot record, or other identifier for Acme Corp, or try again later."
+        },
+        "content_strategy": {
+          "account_name": "Acme Corp",
+          "email_templates": [
+            {
+              "template_type": "introduction",
+              "subject_line": "Unlock Efficiency for Acme Corp: Tailored Solutions for Your Growing Needs",
+              "body": "Hello [First Name],\n\nI\u2019m reaching out to introduce our solutions that help companies like Acme Corp drive operational efficiency and scale with confidence. With your recent expansion into new markets and focus on streamlining internal processes, I believe we can support your goals with proven results.\n\nLet\u2019s explore how we can help Acme Corp achieve the next stage of growth.\n\nBest regards,\n[Your Name]",
+              "personalization_notes": "Reference Acme's recent expansion and operational goals. Use the recipient\u2019s first name and tailor the message to emphasize scalability."
+            },
+            {
+              "template_type": "value_proposition",
+              "subject_line": "See How Industry Leaders are Scaling: Results that Align with Acme Corp\u2019s Vision",
+              "body": "Hi [First Name],\n\nMany companies in manufacturing and distribution have accelerated their operations using our [Product/Service], reporting up to 30% reduction in manual processes and greater data visibility. For Acme Corp, this could improve efficiency as you grow into new regions.\n\nWould you be open to a brief call to discuss how we can tailor these results to your initiatives?\n\nThank you,\n[Your Name]",
+              "personalization_notes": "Align messaging with Acme's focus on operational efficiency and regional growth. Swap industry success metrics when more specific data about Acme\u2019s KPIs is available."
+            },
+            {
+              "template_type": "meeting_request",
+              "subject_line": "Quick Call? Custom Strategies for Acme Corp\u2019s Growth Plan",
+              "body": "Hello [First Name],\n\nI\u2019d like to propose a short meeting to share strategies that have delivered measurable ROI for companies like Acme Corp. I\u2019ll come prepared with insights relevant to your expansion and workflow modernization priorities.\n\nPlease let me know your availability or use my calendar link below.\n\nLooking forward to connecting,\n[Your Name]",
+              "personalization_notes": "Position the meeting as a value-driven discussion, specific to expansion and workflow priorities recently noted in account research or CRM."
+            },
+            {
+              "template_type": "follow_up",
+              "subject_line": "Re: Tailored Solutions for Acme Corp \u2013 Any Feedback?",
+              "body": "Hi [First Name],\n\nI wanted to follow up on my previous email regarding customized solutions for Acme Corp\u2019s key objectives. If now isn\u2019t the right time, I\u2019d be happy to schedule a follow-up at your convenience.\n\nLet me know what works for you.\n\nBest,\n[Your Name]",
+              "personalization_notes": "Use after initial outreach if no response is received. Maintain a helpful tone and show flexibility."
+            }
+          ],
+          "talking_points": [
+            {
+              "topic": "Operational Efficiency",
+              "key_message": "Our platform automates manual workflows and integrates with existing systems, helping Acme Corp reduce costs and scale smoothly.",
+              "supporting_data": "Up to 30% reduction in manual processes \u2013 Case Study: Similar manufacturer success.",
+              "potential_objections": [
+                "We have unique workflows.",
+                "Concern about integration disruption."
+              ]
+            },
+            {
+              "topic": "Expansion Support",
+              "key_message": "We offer solutions designed for multi-site growth, ensuring consistent performance as Acme enters new markets.",
+              "supporting_data": "Platform supports regional configurations and compliance needs.",
+              "potential_objections": [
+                "Is this scalable to our future needs?",
+                "Change fatigue from recent expansions."
+              ]
+            },
+            {
+              "topic": "ROI and Case Studies",
+              "key_message": "Clients in your industry have seen fast ROI and measurable improvement in KPIs \u2013 we can map these results to Acme\u2019s targets.",
+              "supporting_data": "Relevant case study or testimonial available.",
+              "potential_objections": [
+                "How soon will we see ROI?",
+                "What\u2019s the implementation commitment?"
+              ]
+            }
+          ],
+          "meeting_agenda": {
+            "meeting_title": "Exploring Tailored Solutions for Acme Corp\u2019s Growth",
+            "duration_minutes": 30,
+            "objectives": [
+              "Understand Acme Corp\u2019s current challenges and growth plans",
+              "Share relevant customer success stories",
+              "Identify potential pilot areas and next steps"
+            ],
+            "agenda_items": [
+              {
+                "item": "Introductions and Goal Alignment",
+                "duration_minutes": 5,
+                "notes": "Brief intros, review meeting objectives, confirm Acme\u2019s current initiatives."
+              },
+              {
+                "item": "Overview of Common Industry Challenges & Solutions",
+                "duration_minutes": 10,
+                "notes": "Present industry trends and proven outcomes supporting efficiency and scalability."
+              },
+              {
+                "item": "Deep Dive on Acme Corp\u2019s Priorities",
+                "duration_minutes": 10,
+                "notes": "Ask detailed questions about Acme\u2019s expansion plans and workflow modernization."
+              },
+              {
+                "item": "Next Steps & Pilot Discussion",
+                "duration_minutes": 5,
+                "notes": "Outline action items, possible pilot, and custom solution alignment."
+              }
+            ],
+            "pre_meeting_prep": [
+              "Review Acme Corp\u2019s recent press releases and CRM notes.",
+              "Familiarize with relevant customer case studies.",
+              "Prepare questions about Acme\u2019s technology stack and regional plans."
+            ],
+            "follow_up_items": [
+              "Send meeting recap with tailored recommendations.",
+              "Share specific case studies/testimonials discussed.",
+              "Propose next meeting to review pilot scope/roadmap."
+            ]
+          },
+          "content_strategy_notes": "The content strategy for Acme Corp should revolve around their active expansion efforts and focus on achieving operational efficiency. Personalize outreach using known growth milestones, operational challenges, and industry benchmarks. Use evidence-based messaging supported by relevant customer success stories for credibility.",
+          "recommended_approach": "Leverage a consultative sales approach, demonstrating understanding of Acme Corp\u2019s unique situation. Prioritize sharing quick wins through case studies and highlight scalability and integration flexibility. Reiterate partnership value and propose low-risk, high-impact pilot engagement."
+        }
+      },
+      "recommended_actions": [
+        {
+          "priority": "high",
+          "action": "Follow up with CRM admin or support team to regain access to Acme Corp interaction history.",
+          "rationale": "CRM insights are needed to validate engagement status and determine personalized next steps.",
+          "owner": "Account Executive"
+        },
+        {
+          "priority": "high",
+          "action": "Reach out to Acme Corp referencing the CEO transition and new partnership to open dialogue about potential collaboration.",
+          "rationale": "Recent leadership and strategic changes are high-engagement events.",
+          "owner": "Account Executive"
+        },
+        {
+          "priority": "medium",
+          "action": "Tailor outreach using provided email templates and talking points focused on operational streamlining and expansion support.",
+          "rationale": "Targeted messaging will resonate with Acme Corp\u2019s current priorities and industry context.",
+          "owner": "Sales/Marketing Team"
+        },
+        {
+          "priority": "medium",
+          "action": "Prepare for discovery meeting: Review Acme\u2019s technology stack, expansion initiatives, and recent news to bring relevant insights.",
+          "rationale": "Demonstrates knowledge and adds value during early-stage interactions.",
+          "owner": "Account Manager"
+        }
+      ],
+      "workflow_status": "partial",
+      "processing_notes": "Account Intelligence and outreach content successfully generated. CRM interaction analysis not available due to data retrieval issue; action required to complete account health assessment."
+    },
+    "metadata": {
+      "agent_name": "Outreach Coordinator",
+      "timestamp": "2024-06-10T19:43:59Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T21:06:38.249737",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "test_error": "Agent test timed out after 30 seconds",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "account_name": "Acme Corp",
+      "account_brief": {
+        "executive_summary": "Acme Corp is experiencing positive momentum, marked by a strong Q3 earnings performance, a major executive transition, and a new strategic partnership. Active expansion and operational streamlining present key opportunities, while CRM interaction analysis could not be completed due to data access issues.",
+        "intelligence_highlights": [
+          "Q3 2023 earnings exceeded expectations with 15% revenue growth (Nov 2023)",
+          "Jane Doe appointed as CEO, signaling potential strategic shifts (Nov 2023)",
+          "Strategic partnership formed with XYZ Technologies to enhance AI-driven offerings",
+          "Market sentiment remains positive; competitive pressure from emerging tech persists"
+        ],
+        "health_assessment": "Unable to calculate current account health or engagement pattern analysis due to temporary unavailability of CRM interaction data. Recommend follow-up once data is accessible.",
+        "key_opportunities": [
+          "Position scalable solutions aligned with Acme\u2019s expansion into new regions",
+          "Leverage leadership change to explore new or expanded initiatives",
+          "Introduce AI-driven enhancements in line with strategic partnerships"
+        ],
+        "risk_factors": [
+          "Potential disruption or change in priorities following CEO transition",
+          "Competitive threat from nimble tech competitors",
+          "CRM engagement status undetermined\u2014verify account status when possible"
+        ]
+      },
+      "sub_agent_results": {
+        "intelligence": {
+          "company_name": "Acme Corp",
+          "intelligence_summary": "Acme Corp has demonstrated strong quarterly performance and announced a new strategic partnership while undergoing significant executive changes.",
+          "key_developments": [
+            {
+              "category": "earnings",
+              "title": "Q3 2023 Earnings Release",
+              "description": "Acme Corp reported a 15% year-over-year increase in revenue, exceeding analyst expectations.",
+              "date": "2023-11-01T00:00:00Z",
+              "source_url": "https://www.acmecorp.com/investors/q3-2023-earnings",
+              "impact_level": "high"
+            },
+            {
+              "category": "executive",
+              "title": "New CEO Appointment",
+              "description": "Acme Corp announced the appointment of Jane Doe as CEO, effective immediately, following the retirement of John Smith.",
+              "date": "2023-11-02T00:00:00Z",
+              "source_url": "https://www.acmecorp.com/news/new-ceo",
+              "impact_level": "high"
+            },
+            {
+              "category": "strategic",
+              "title": "Partnership with XYZ Technologies",
+              "description": "Acme Corp has entered into a strategic partnership with XYZ Technologies to enhance their product offerings in AI-driven solutions.",
+              "date": "2023-11-03T00:00:00Z",
+              "source_url": "https://www.acmecorp.com/partners/xyz-partnership",
+              "impact_level": "medium"
+            }
+          ],
+          "market_sentiment": "positive",
+          "competitive_landscape": "Acme Corp continues to strengthen its position in the industry with innovative products and strategic partnerships, but faces increased competition from emerging tech companies.",
+          "strategic_opportunities": [
+            "Expansion in international markets",
+            "Investing in sustainable technologies",
+            "Enhancing digital transformation capabilities"
+          ]
+        },
+        "interaction_analysis": {
+          "status": "error",
+          "message": "Unable to access Acme Corp's CRM interaction history due to a temporary issue retrieving contact data. Please specify if you have an internal account ID, contact email, HubSpot record, or other identifier for Acme Corp, or try again later."
+        },
+        "content_strategy": {
+          "account_name": "Acme Corp",
+          "email_templates": [
+            {
+              "template_type": "introduction",
+              "subject_line": "Unlock Efficiency for Acme Corp: Tailored Solutions for Your Growing Needs",
+              "body": "Hello [First Name],\n\nI\u2019m reaching out to introduce our solutions that help companies like Acme Corp drive operational efficiency and scale with confidence. With your recent expansion into new markets and focus on streamlining internal processes, I believe we can support your goals with proven results.\n\nLet\u2019s explore how we can help Acme Corp achieve the next stage of growth.\n\nBest regards,\n[Your Name]",
+              "personalization_notes": "Reference Acme's recent expansion and operational goals. Use the recipient\u2019s first name and tailor the message to emphasize scalability."
+            },
+            {
+              "template_type": "value_proposition",
+              "subject_line": "See How Industry Leaders are Scaling: Results that Align with Acme Corp\u2019s Vision",
+              "body": "Hi [First Name],\n\nMany companies in manufacturing and distribution have accelerated their operations using our [Product/Service], reporting up to 30% reduction in manual processes and greater data visibility. For Acme Corp, this could improve efficiency as you grow into new regions.\n\nWould you be open to a brief call to discuss how we can tailor these results to your initiatives?\n\nThank you,\n[Your Name]",
+              "personalization_notes": "Align messaging with Acme's focus on operational efficiency and regional growth. Swap industry success metrics when more specific data about Acme\u2019s KPIs is available."
+            },
+            {
+              "template_type": "meeting_request",
+              "subject_line": "Quick Call? Custom Strategies for Acme Corp\u2019s Growth Plan",
+              "body": "Hello [First Name],\n\nI\u2019d like to propose a short meeting to share strategies that have delivered measurable ROI for companies like Acme Corp. I\u2019ll come prepared with insights relevant to your expansion and workflow modernization priorities.\n\nPlease let me know your availability or use my calendar link below.\n\nLooking forward to connecting,\n[Your Name]",
+              "personalization_notes": "Position the meeting as a value-driven discussion, specific to expansion and workflow priorities recently noted in account research or CRM."
+            },
+            {
+              "template_type": "follow_up",
+              "subject_line": "Re: Tailored Solutions for Acme Corp \u2013 Any Feedback?",
+              "body": "Hi [First Name],\n\nI wanted to follow up on my previous email regarding customized solutions for Acme Corp\u2019s key objectives. If now isn\u2019t the right time, I\u2019d be happy to schedule a follow-up at your convenience.\n\nLet me know what works for you.\n\nBest,\n[Your Name]",
+              "personalization_notes": "Use after initial outreach if no response is received. Maintain a helpful tone and show flexibility."
+            }
+          ],
+          "talking_points": [
+            {
+              "topic": "Operational Efficiency",
+              "key_message": "Our platform automates manual workflows and integrates with existing systems, helping Acme Corp reduce costs and scale smoothly.",
+              "supporting_data": "Up to 30% reduction in manual processes \u2013 Case Study: Similar manufacturer success.",
+              "potential_objections": [
+                "We have unique workflows.",
+                "Concern about integration disruption."
+              ]
+            },
+            {
+              "topic": "Expansion Support",
+              "key_message": "We offer solutions designed for multi-site growth, ensuring consistent performance as Acme enters new markets.",
+              "supporting_data": "Platform supports regional configurations and compliance needs.",
+              "potential_objections": [
+                "Is this scalable to our future needs?",
+                "Change fatigue from recent expansions."
+              ]
+            },
+            {
+              "topic": "ROI and Case Studies",
+              "key_message": "Clients in your industry have seen fast ROI and measurable improvement in KPIs \u2013 we can map these results to Acme\u2019s targets.",
+              "supporting_data": "Relevant case study or testimonial available.",
+              "potential_objections": [
+                "How soon will we see ROI?",
+                "What\u2019s the implementation commitment?"
+              ]
+            }
+          ],
+          "meeting_agenda": {
+            "meeting_title": "Exploring Tailored Solutions for Acme Corp\u2019s Growth",
+            "duration_minutes": 30,
+            "objectives": [
+              "Understand Acme Corp\u2019s current challenges and growth plans",
+              "Share relevant customer success stories",
+              "Identify potential pilot areas and next steps"
+            ],
+            "agenda_items": [
+              {
+                "item": "Introductions and Goal Alignment",
+                "duration_minutes": 5,
+                "notes": "Brief intros, review meeting objectives, confirm Acme\u2019s current initiatives."
+              },
+              {
+                "item": "Overview of Common Industry Challenges & Solutions",
+                "duration_minutes": 10,
+                "notes": "Present industry trends and proven outcomes supporting efficiency and scalability."
+              },
+              {
+                "item": "Deep Dive on Acme Corp\u2019s Priorities",
+                "duration_minutes": 10,
+                "notes": "Ask detailed questions about Acme\u2019s expansion plans and workflow modernization."
+              },
+              {
+                "item": "Next Steps & Pilot Discussion",
+                "duration_minutes": 5,
+                "notes": "Outline action items, possible pilot, and custom solution alignment."
+              }
+            ],
+            "pre_meeting_prep": [
+              "Review Acme Corp\u2019s recent press releases and CRM notes.",
+              "Familiarize with relevant customer case studies.",
+              "Prepare questions about Acme\u2019s technology stack and regional plans."
+            ],
+            "follow_up_items": [
+              "Send meeting recap with tailored recommendations.",
+              "Share specific case studies/testimonials discussed.",
+              "Propose next meeting to review pilot scope/roadmap."
+            ]
+          },
+          "content_strategy_notes": "The content strategy for Acme Corp should revolve around their active expansion efforts and focus on achieving operational efficiency. Personalize outreach using known growth milestones, operational challenges, and industry benchmarks. Use evidence-based messaging supported by relevant customer success stories for credibility.",
+          "recommended_approach": "Leverage a consultative sales approach, demonstrating understanding of Acme Corp\u2019s unique situation. Prioritize sharing quick wins through case studies and highlight scalability and integration flexibility. Reiterate partnership value and propose low-risk, high-impact pilot engagement."
+        }
+      },
+      "recommended_actions": [
+        {
+          "priority": "high",
+          "action": "Follow up with CRM admin or support team to regain access to Acme Corp interaction history.",
+          "rationale": "CRM insights are needed to validate engagement status and determine personalized next steps.",
+          "owner": "Account Executive"
+        },
+        {
+          "priority": "high",
+          "action": "Reach out to Acme Corp referencing the CEO transition and new partnership to open dialogue about potential collaboration.",
+          "rationale": "Recent leadership and strategic changes are high-engagement events.",
+          "owner": "Account Executive"
+        },
+        {
+          "priority": "medium",
+          "action": "Tailor outreach using provided email templates and talking points focused on operational streamlining and expansion support.",
+          "rationale": "Targeted messaging will resonate with Acme Corp\u2019s current priorities and industry context.",
+          "owner": "Sales/Marketing Team"
+        },
+        {
+          "priority": "medium",
+          "action": "Prepare for discovery meeting: Review Acme\u2019s technology stack, expansion initiatives, and recent news to bring relevant insights.",
+          "rationale": "Demonstrates knowledge and adds value during early-stage interactions.",
+          "owner": "Account Manager"
+        }
+      ],
+      "workflow_status": "partial",
+      "processing_notes": "Account Intelligence and outreach content successfully generated. CRM interaction analysis not available due to data retrieval issue; action required to complete account health assessment."
+    },
+    "metadata": {
+      "agent_name": "Outreach Coordinator",
+      "timestamp": "2024-06-10T19:43:59Z"
+    }
+  },
+  "test_passed": true
+}

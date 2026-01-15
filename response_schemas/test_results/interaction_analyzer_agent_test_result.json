@@ -1,0 +1,63 @@
+{
+  "agent_name": "Interaction Analyzer Agent",
+  "agent_id": "69695526a5272eccb326b603",
+  "test_message": "Analyze interaction history for TechStart Inc and provide account health score with recommendations",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-15T21:09:53.116857",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "account_health_score": 72,
+      "engagement_level": "moderately_engaged",
+      "interaction_summary": {
+        "total_interactions": 7,
+        "last_interaction_date": "2024-06-10",
+        "days_since_last_contact": 35,
+        "avg_response_time_hours": 18.7
+      },
+      "pattern_analysis": {
+        "trend": "slightly_declining_engagement",
+        "risk_level": "medium",
+        "engagement_quality": "moderate"
+      },
+      "recommendations": [
+        {
+          "priority": "high",
+          "action": "Initiate follow-up call",
+          "reasoning": "Extended period since last contact; needs direct re-engagement to restore momentum"
+        },
+        {
+          "priority": "medium",
+          "action": "Send value-driven industry update",
+          "reasoning": "Past interactions were positive\u2014sharing relevant developments may spark renewed interest"
+        },
+        {
+          "priority": "low",
+          "action": "Invite to upcoming webinar",
+          "reasoning": "Broader engagement avenue can nurture interest without direct sales pressure"
+        }
+      ],
+      "key_contacts": [
+        {
+          "name": "Emily Chen",
+          "role": "Head of Product",
+          "engagement_score": 82,
+          "last_interaction": "2024-06-10"
+        },
+        {
+          "name": "Carlos Rivera",
+          "role": "IT Director",
+          "engagement_score": 68,
+          "last_interaction": "2024-05-22"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Interaction Analyzer Agent",
+      "timestamp": "2024-07-15T10:30:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"account_health_score\": 72,\n    \"engagement_level\": \"moderately_engaged\",\n    \"interaction_summary\": {\n      \"total_interactions\": 7,\n      \"last_interaction_date\": \"2024-06-10\",\n      \"days_since_last_contact\": 35,\n      \"avg_response_time_hours\": 18.7\n    },\n    \"pattern_analysis\": {\n      \"trend\": \"slightly_declining_engagement\",\n      \"risk_level\": \"medium\",\n      \"engagement_quality\": \"moderate\"\n    },\n    \"recommendations\": [\n      {\n        \"priority\": \"high\",\n        \"action\": \"Initiate follow-up call\",\n        \"reasoning\": \"Extended period since last contact; needs direct re-engagement to restore momentum\"\n      },\n      {\n        \"priority\": \"medium\",\n        \"action\": \"Send value-driven industry update\",\n        \"reasoning\": \"Past interactions were positive\u2014sharing relevant developments may spark renewed interest\"\n      },\n      {\n        \"priority\": \"low\",\n        \"action\": \"Invite to upcoming webinar\",\n        \"reasoning\": \"Broader engagement avenue can nurture interest without direct sales pressure\"\n      }\n    ],\n    \"key_contacts\": [\n      {\n        \"name\": \"Emily Chen\",\n        \"role\": \"Head of Product\",\n        \"engagement_score\": 82,\n        \"last_interaction\": \"2024-06-10\"\n      },\n      {\n        \"name\": \"Carlos Rivera\",\n        \"role\": \"IT Director\",\n        \"engagement_score\": 68,\n        \"last_interaction\": \"2024-05-22\"\n      }\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Interaction Analyzer Agent\",\n    \"timestamp\": \"2024-07-15T10:30:00Z\"\n  }\n}"
+}

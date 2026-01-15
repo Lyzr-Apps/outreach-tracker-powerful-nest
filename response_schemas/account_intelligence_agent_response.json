@@ -1,0 +1,124 @@
+{
+  "agent_name": "Account Intelligence Agent",
+  "agent_id": "6969550ba5272eccb326b5ff",
+  "agent_purpose": "research",
+  "description": "Returns market intelligence including company developments, earnings, executive changes, and strategic opportunities",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "company_name": "string",
+      "intelligence_summary": "string",
+      "key_developments": [
+        {
+          "category": "string",
+          "title": "string",
+          "description": "string",
+          "date": "string",
+          "source_url": "string",
+          "impact_level": "string"
+        }
+      ],
+      "market_sentiment": "string",
+      "competitive_landscape": "string",
+      "strategic_opportunities": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "company_name": "Acme Corp",
+      "intelligence_summary": "Acme Corp has reported positive earnings growth and undergone significant executive changes this quarter. Additionally, they have announced a new strategic partnership aimed at expanding their market reach.",
+      "key_developments": [
+        {
+          "category": "earnings",
+          "title": "Quarterly Earnings Report",
+          "description": "Acme Corp reported a 15% increase in revenue compared to the previous quarter, exceeding analyst expectations.",
+          "date": "2023-10-10T00:00:00Z",
+          "source_url": "https://www.acmecorp.com/earnings-report",
+          "impact_level": "high"
+        },
+        {
+          "category": "executive",
+          "title": "New CEO Appointment",
+          "description": "Acme Corp has appointed Jane Doe as the new CEO, effective immediately, following the retirement of the previous CEO.",
+          "date": "2023-10-05T00:00:00Z",
+          "source_url": "https://www.acmecorp.com/news/new-ceo",
+          "impact_level": "high"
+        },
+        {
+          "category": "strategic",
+          "title": "Partnership with XYZ Inc.",
+          "description": "Acme Corp announced a strategic partnership with XYZ Inc. to develop innovative product lines and enhance distribution capabilities.",
+          "date": "2023-10-01T00:00:00Z",
+          "source_url": "https://www.acmecorp.com/partnership-xyz",
+          "impact_level": "medium"
+        }
+      ],
+      "market_sentiment": "positive",
+      "competitive_landscape": "Acme Corp is positioning itself as a leader in the market with its innovative product offerings and recent executive changes, which could enhance its competitive edge significantly.",
+      "strategic_opportunities": [
+        "Expand into new geographical markets",
+        "Leverage CEO's experience in digital transformation",
+        "Develop new products through strategic partnerships"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Account Intelligence Agent",
+      "timestamp": "2023-10-12T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T21:03:55.978800",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "company_name": "Acme Corp",
+      "intelligence_summary": "Acme Corp has reported positive earnings growth and undergone significant executive changes this quarter. Additionally, they have announced a new strategic partnership aimed at expanding their market reach.",
+      "key_developments": [
+        {
+          "category": "earnings",
+          "title": "Quarterly Earnings Report",
+          "description": "Acme Corp reported a 15% increase in revenue compared to the previous quarter, exceeding analyst expectations.",
+          "date": "2023-10-10T00:00:00Z",
+          "source_url": "https://www.acmecorp.com/earnings-report",
+          "impact_level": "high"
+        },
+        {
+          "category": "executive",
+          "title": "New CEO Appointment",
+          "description": "Acme Corp has appointed Jane Doe as the new CEO, effective immediately, following the retirement of the previous CEO.",
+          "date": "2023-10-05T00:00:00Z",
+          "source_url": "https://www.acmecorp.com/news/new-ceo",
+          "impact_level": "high"
+        },
+        {
+          "category": "strategic",
+          "title": "Partnership with XYZ Inc.",
+          "description": "Acme Corp announced a strategic partnership with XYZ Inc. to develop innovative product lines and enhance distribution capabilities.",
+          "date": "2023-10-01T00:00:00Z",
+          "source_url": "https://www.acmecorp.com/partnership-xyz",
+          "impact_level": "medium"
+        }
+      ],
+      "market_sentiment": "positive",
+      "competitive_landscape": "Acme Corp is positioning itself as a leader in the market with its innovative product offerings and recent executive changes, which could enhance its competitive edge significantly.",
+      "strategic_opportunities": [
+        "Expand into new geographical markets",
+        "Leverage CEO's experience in digital transformation",
+        "Develop new products through strategic partnerships"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Account Intelligence Agent",
+      "timestamp": "2023-10-12T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

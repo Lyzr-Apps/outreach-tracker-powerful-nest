@@ -1,0 +1,61 @@
+{
+  "agent_name": "Email Delivery Agent",
+  "agent_id": "696955799ea90559bbf3d8e9",
+  "agent_purpose": "assistant",
+  "description": "Returns email delivery confirmation including recipient, subject, delivery status, and message ID",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "email_sent": "boolean",
+      "recipient_email": "string",
+      "subject": "string",
+      "sent_at": "string",
+      "message_id": "string",
+      "delivery_status": "string",
+      "error_message": "string",
+      "tracking_enabled": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "email_sent": false,
+      "recipient_email": "john@acmecorp.com",
+      "subject": "Congratulations on Q3 Results",
+      "sent_at": "",
+      "message_id": "",
+      "delivery_status": "failed",
+      "error_message": "Explicit user approval required before sending email. Please review the draft and confirm if you would like to send this email.",
+      "tracking_enabled": false
+    },
+    "metadata": {
+      "agent_name": "Email Delivery Agent",
+      "timestamp": "2024-06-13T13:58:08.859Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T21:06:47.466590",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "email_sent": false,
+      "recipient_email": "john@acmecorp.com",
+      "subject": "Congratulations on Q3 Results",
+      "sent_at": "",
+      "message_id": "",
+      "delivery_status": "failed",
+      "error_message": "Explicit user approval required before sending email. Please review the draft and confirm if you would like to send this email.",
+      "tracking_enabled": false
+    },
+    "metadata": {
+      "agent_name": "Email Delivery Agent",
+      "timestamp": "2024-06-13T13:58:08.859Z"
+    }
+  },
+  "test_passed": true
+}

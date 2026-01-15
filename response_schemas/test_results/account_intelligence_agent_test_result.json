@@ -1,0 +1,54 @@
+{
+  "agent_name": "Account Intelligence Agent",
+  "agent_id": "6969550ba5272eccb326b5ff",
+  "test_message": "Find latest company developments for Acme Corp including earnings, executive changes, and strategic announcements",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-15T21:03:55.978206",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "company_name": "Acme Corp",
+      "intelligence_summary": "Acme Corp has reported positive earnings growth and undergone significant executive changes this quarter. Additionally, they have announced a new strategic partnership aimed at expanding their market reach.",
+      "key_developments": [
+        {
+          "category": "earnings",
+          "title": "Quarterly Earnings Report",
+          "description": "Acme Corp reported a 15% increase in revenue compared to the previous quarter, exceeding analyst expectations.",
+          "date": "2023-10-10T00:00:00Z",
+          "source_url": "https://www.acmecorp.com/earnings-report",
+          "impact_level": "high"
+        },
+        {
+          "category": "executive",
+          "title": "New CEO Appointment",
+          "description": "Acme Corp has appointed Jane Doe as the new CEO, effective immediately, following the retirement of the previous CEO.",
+          "date": "2023-10-05T00:00:00Z",
+          "source_url": "https://www.acmecorp.com/news/new-ceo",
+          "impact_level": "high"
+        },
+        {
+          "category": "strategic",
+          "title": "Partnership with XYZ Inc.",
+          "description": "Acme Corp announced a strategic partnership with XYZ Inc. to develop innovative product lines and enhance distribution capabilities.",
+          "date": "2023-10-01T00:00:00Z",
+          "source_url": "https://www.acmecorp.com/partnership-xyz",
+          "impact_level": "medium"
+        }
+      ],
+      "market_sentiment": "positive",
+      "competitive_landscape": "Acme Corp is positioning itself as a leader in the market with its innovative product offerings and recent executive changes, which could enhance its competitive edge significantly.",
+      "strategic_opportunities": [
+        "Expand into new geographical markets",
+        "Leverage CEO's experience in digital transformation",
+        "Develop new products through strategic partnerships"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Account Intelligence Agent",
+      "timestamp": "2023-10-12T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"company_name\": \"Acme Corp\",\n    \"intelligence_summary\": \"Acme Corp has reported positive earnings growth and undergone significant executive changes this quarter. Additionally, they have announced a new strategic partnership aimed at expanding their market reach.\",\n    \"key_developments\": [\n      {\n        \"category\": \"earnings\",\n        \"title\": \"Quarterly Earnings Report\",\n        \"description\": \"Acme Corp reported a 15% increase in revenue compared to the previous quarter, exceeding analyst expectations.\",\n        \"date\": \"2023-10-10T00:00:00Z\",\n        \"source_url\": \"https://www.acmecorp.com/earnings-report\",\n        \"impact_level\": \"high\"\n      },\n      {\n        \"category\": \"executive\",\n        \"title\": \"New CEO Appointment\",\n        \"description\": \"Acme Corp has appointed Jane Doe as the new CEO, effective immediately, following the retirement of the previous CEO.\",\n        \"date\": \"2023-10-05T00:00:00Z\",\n        \"source_url\": \"https://www.acmecorp.com/news/new-ceo\",\n        \"impact_level\": \"high\"\n      },\n      {\n        \"category\": \"strategic\",\n        \"title\": \"Partnership with XYZ Inc.\",\n        \"description\": \"Acme Corp announced a strategic partnership with XYZ Inc. to develop innovative product lines and enhance distribution capabilities.\",\n        \"date\": \"2023-10-01T00:00:00Z\",\n        \"source_url\": \"https://www.acmecorp.com/partnership-xyz\",\n        \"impact_level\": \"medium\"\n      }\n    ],\n    \"market_sentiment\": \"positive\",\n    \"competitive_landscape\": \"Acme Corp is positioning itself as a leader in the market with its innovative product offerings and recent executive changes, which could enhance its competitive edge significantly.\",\n    \"strategic_opportunities\": [\n      \"Expand into new geographical markets\",\n      \"Leverage CEO's experience in digital transformation\",\n      \"Develop new products through strategic partnerships\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Account Intelligence Agent\",\n    \"timestamp\": \"2023-10-12T12:00:00Z\"\n  }\n}"
+}

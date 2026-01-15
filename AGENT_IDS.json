@@ -1,0 +1,94 @@
+{
+  "platform": "OutreachIQ",
+  "creation_date": "2026-01-15",
+  "total_agents": 5,
+  "agents": [
+    {
+      "name": "Outreach Coordinator",
+      "agent_id": "6969559a9ea90559bbf3d8ea",
+      "type": "Manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "manages": [
+        "6969550ba5272eccb326b5ff",
+        "69695526a5272eccb326b603",
+        "69695548a5272eccb326b605"
+      ],
+      "response_schema": "response_schemas/outreach_coordinator_response.json"
+    },
+    {
+      "name": "Account Intelligence Agent",
+      "agent_id": "6969550ba5272eccb326b5ff",
+      "type": "Sub-Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "parent": "6969559a9ea90559bbf3d8ea",
+      "response_schema": "response_schemas/account_intelligence_agent_response.json"
+    },
+    {
+      "name": "Interaction Analyzer Agent",
+      "agent_id": "69695526a5272eccb326b603",
+      "type": "Sub-Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "parent": "6969559a9ea90559bbf3d8ea",
+      "integrations": ["HubSpot"],
+      "response_schema": "response_schemas/interaction_analyzer_agent_response.json"
+    },
+    {
+      "name": "Content Strategist Agent",
+      "agent_id": "69695548a5272eccb326b605",
+      "type": "Sub-Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "parent": "6969559a9ea90559bbf3d8ea",
+      "integrations": ["Google Calendar"],
+      "knowledge_base": {
+        "rag_id": "69695534f0744176a3bf0599",
+        "rag_name": "outreachiqcompanyknowledgebaseru1x"
+      },
+      "response_schema": "response_schemas/content_strategist_agent_response.json"
+    },
+    {
+      "name": "Email Delivery Agent",
+      "agent_id": "696955799ea90559bbf3d8e9",
+      "type": "Independent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "integrations": ["Gmail"],
+      "response_schema": "response_schemas/email_delivery_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "OutreachIQ Company Knowledge Base",
+      "rag_id": "69695534f0744176a3bf0599",
+      "rag_name": "outreachiqcompanyknowledgebaseru1x",
+      "used_by": "Content Strategist Agent (69695548a5272eccb326b605)"
+    }
+  ],
+  "integrations_summary": {
+    "HubSpot": {
+      "actions": ["HUBSPOT_LIST_CONTACTS_PAGE", "HUBSPOT_READ_CRM_CONTACT_BY_ID", "HUBSPOT_SEARCH_CONTACTS_BY_CRITERIA"],
+      "used_by": "Interaction Analyzer Agent (69695526a5272eccb326b603)"
+    },
+    "Gmail": {
+      "actions": ["GMAIL_SEND_EMAIL"],
+      "used_by": "Email Delivery Agent (696955799ea90559bbf3d8e9)"
+    },
+    "Google Calendar": {
+      "actions": ["GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_FIND_FREE_SLOTS"],
+      "used_by": "Content Strategist Agent (69695548a5272eccb326b605)"
+    }
+  }
+}

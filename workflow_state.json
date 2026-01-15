@@ -1,0 +1,96 @@
+{
+  "workflow_name": "OutreachIQ Platform",
+  "created_at": "2026-01-15T00:00:00Z",
+  "agents": [
+    {
+      "agent_id": "6969559a9ea90559bbf3d8ea",
+      "name": "Outreach Coordinator",
+      "type": "Manager",
+      "status": "active",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "managed_agents": [
+        "6969550ba5272eccb326b5ff",
+        "69695526a5272eccb326b603",
+        "69695548a5272eccb326b605"
+      ]
+    },
+    {
+      "agent_id": "6969550ba5272eccb326b5ff",
+      "name": "Account Intelligence Agent",
+      "type": "Sub-Agent",
+      "status": "active",
+      "model": "sonar-pro",
+      "provider": "Perplexity",
+      "parent_agent": "6969559a9ea90559bbf3d8ea"
+    },
+    {
+      "agent_id": "69695526a5272eccb326b603",
+      "name": "Interaction Analyzer Agent",
+      "type": "Sub-Agent",
+      "status": "active",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "parent_agent": "6969559a9ea90559bbf3d8ea",
+      "integrations": ["HubSpot"]
+    },
+    {
+      "agent_id": "69695548a5272eccb326b605",
+      "name": "Content Strategist Agent",
+      "type": "Sub-Agent",
+      "status": "active",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "parent_agent": "6969559a9ea90559bbf3d8ea",
+      "features": ["Knowledge Base"],
+      "integrations": ["Google Calendar"],
+      "knowledge_base": {
+        "rag_id": "69695534f0744176a3bf0599",
+        "rag_name": "outreachiqcompanyknowledgebaseru1x"
+      }
+    },
+    {
+      "agent_id": "696955799ea90559bbf3d8e9",
+      "name": "Email Delivery Agent",
+      "type": "Independent",
+      "status": "active",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "integrations": ["Gmail"]
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "69695534f0744176a3bf0599",
+      "name": "OutreachIQ Company Knowledge Base",
+      "collection_name": "outreachiqcompanyknowledgebaseru1x",
+      "description": "Company playbooks, product info, case studies, email templates, sales materials",
+      "used_by": ["69695548a5272eccb326b605"]
+    }
+  ],
+  "integrations": [
+    {
+      "name": "HubSpot",
+      "type": "composio",
+      "actions": ["HUBSPOT_LIST_CONTACTS_PAGE", "HUBSPOT_READ_CRM_CONTACT_BY_ID", "HUBSPOT_SEARCH_CONTACTS_BY_CRITERIA"],
+      "used_by": ["69695526a5272eccb326b603"]
+    },
+    {
+      "name": "Gmail",
+      "type": "composio",
+      "actions": ["GMAIL_SEND_EMAIL"],
+      "used_by": ["696955799ea90559bbf3d8e9"]
+    },
+    {
+      "name": "Google Calendar",
+      "type": "composio",
+      "actions": ["GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_FIND_FREE_SLOTS"],
+      "used_by": ["69695548a5272eccb326b605"]
+    }
+  ],
+  "workflow_structure": {
+    "entry_point": "6969559a9ea90559bbf3d8ea",
+    "manager_subagent_pattern": true,
+    "independent_agents": ["696955799ea90559bbf3d8e9"]
+  }
+}

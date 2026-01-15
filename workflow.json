@@ -1,0 +1,202 @@
+{
+  "workflow_name": "OutreachIQ Platform",
+  "description": "Intelligent account analysis and outreach workflow with CRM integration, market intelligence, and automated content generation",
+  "created_at": "2026-01-15T00:00:00Z",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "Account Detail Request",
+      "nodeCategory": "input",
+      "position": {"x": 100, "y": 200}
+    },
+    {
+      "id": "outreach_coordinator",
+      "type": "Agent",
+      "label": "Outreach Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6969559a9ea90559bbf3d8ea",
+      "agent_type": "Manager",
+      "position": {"x": 400, "y": 200}
+    },
+    {
+      "id": "account_intelligence",
+      "type": "Agent",
+      "label": "Account Intelligence Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6969550ba5272eccb326b5ff",
+      "agent_type": "Sub-Agent",
+      "position": {"x": 400, "y": 400}
+    },
+    {
+      "id": "interaction_analyzer",
+      "type": "Agent",
+      "label": "Interaction Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69695526a5272eccb326b603",
+      "agent_type": "Sub-Agent",
+      "position": {"x": 600, "y": 400}
+    },
+    {
+      "id": "content_strategist",
+      "type": "Agent",
+      "label": "Content Strategist Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69695548a5272eccb326b605",
+      "agent_type": "Sub-Agent",
+      "position": {"x": 800, "y": 400}
+    },
+    {
+      "id": "email_delivery",
+      "type": "Agent",
+      "label": "Email Delivery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "696955799ea90559bbf3d8e9",
+      "agent_type": "Independent",
+      "position": {"x": 700, "y": 200}
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Account Brief & Outreach",
+      "nodeCategory": "end",
+      "position": {"x": 1000, "y": 300}
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "outreach_coordinator",
+      "label": "Generate Insights"
+    },
+    {
+      "source": "outreach_coordinator",
+      "target": "account_intelligence",
+      "label": "Delegate: Intelligence"
+    },
+    {
+      "source": "outreach_coordinator",
+      "target": "interaction_analyzer",
+      "label": "Delegate: CRM Analysis"
+    },
+    {
+      "source": "outreach_coordinator",
+      "target": "content_strategist",
+      "label": "Delegate: Content"
+    },
+    {
+      "source": "outreach_coordinator",
+      "target": "email_delivery",
+      "label": "Send Outreach (Separate Trigger)"
+    },
+    {
+      "source": "account_intelligence",
+      "target": "output_node",
+      "label": "Intelligence Report"
+    },
+    {
+      "source": "interaction_analyzer",
+      "target": "output_node",
+      "label": "Health Analysis"
+    },
+    {
+      "source": "content_strategist",
+      "target": "output_node",
+      "label": "Content Templates"
+    },
+    {
+      "source": "email_delivery",
+      "target": "output_node",
+      "label": "Delivery Confirmation"
+    }
+  ],
+  "agents": {
+    "outreach_coordinator": {
+      "agent_id": "6969559a9ea90559bbf3d8ea",
+      "name": "Outreach Coordinator",
+      "description": "Orchestrates account analysis workflow, routes requests to specialized sub-agents, and aggregates intelligence, suggestions, and content into unified account brief",
+      "type": "Manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        {
+          "id": "6969550ba5272eccb326b5ff",
+          "name": "Account Intelligence Agent"
+        },
+        {
+          "id": "69695526a5272eccb326b603",
+          "name": "Interaction Analyzer Agent"
+        },
+        {
+          "id": "69695548a5272eccb326b605",
+          "name": "Content Strategist Agent"
+        }
+      ]
+    },
+    "account_intelligence": {
+      "agent_id": "6969550ba5272eccb326b5ff",
+      "name": "Account Intelligence Agent",
+      "description": "Searches web for latest company developments including earnings releases, executive appointments, strategic announcements, and competitive moves",
+      "type": "Sub-Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "parent_agent": "6969559a9ea90559bbf3d8ea"
+    },
+    "interaction_analyzer": {
+      "agent_id": "69695526a5272eccb326b603",
+      "name": "Interaction Analyzer Agent",
+      "description": "Reviews CRM interaction history, identifies engagement patterns, calculates account health score, and generates prioritized next-step recommendations",
+      "type": "Sub-Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "parent_agent": "6969559a9ea90559bbf3d8ea",
+      "integrations": {
+        "hubspot": {
+          "actions": ["HUBSPOT_LIST_CONTACTS_PAGE", "HUBSPOT_READ_CRM_CONTACT_BY_ID", "HUBSPOT_SEARCH_CONTACTS_BY_CRITERIA"]
+        }
+      }
+    },
+    "content_strategist": {
+      "agent_id": "69695548a5272eccb326b605",
+      "name": "Content Strategist Agent",
+      "description": "Generates personalized email templates, talking points, and meeting agendas using account intelligence and company knowledge base",
+      "type": "Sub-Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "parent_agent": "6969559a9ea90559bbf3d8ea",
+      "knowledge_base": {
+        "rag_id": "69695534f0744176a3bf0599",
+        "rag_name": "outreachiqcompanyknowledgebaseru1x",
+        "description": "Company playbooks, product info, case studies, email templates, sales materials"
+      },
+      "integrations": {
+        "googlecalendar": {
+          "actions": ["GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_FIND_FREE_SLOTS"]
+        }
+      }
+    },
+    "email_delivery": {
+      "agent_id": "696955799ea90559bbf3d8e9",
+      "name": "Email Delivery Agent",
+      "description": "Sends approved outreach emails via Gmail after user reviews and confirms generated content",
+      "type": "Independent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "integrations": {
+        "gmail": {
+          "actions": ["GMAIL_SEND_EMAIL"]
+        }
+      }
+    }
+  }
+}

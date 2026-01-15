@@ -1,0 +1,27 @@
+{
+  "agent_name": "Email Delivery Agent",
+  "agent_id": "696955799ea90559bbf3d8e9",
+  "test_message": "Send email to john@acmecorp.com with subject 'Congratulations on Q3 Results' and body 'Hi John, saw your impressive Q3 earnings...'",
+  "expected_purpose": "custom",
+  "timestamp": "2026-01-15T21:06:47.463822",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "email_sent": false,
+      "recipient_email": "john@acmecorp.com",
+      "subject": "Congratulations on Q3 Results",
+      "sent_at": "",
+      "message_id": "",
+      "delivery_status": "failed",
+      "error_message": "Explicit user approval required before sending email. Please review the draft and confirm if you would like to send this email.",
+      "tracking_enabled": false
+    },
+    "metadata": {
+      "agent_name": "Email Delivery Agent",
+      "timestamp": "2024-06-13T13:58:08.859Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"email_sent\": false,\n    \"recipient_email\": \"john@acmecorp.com\",\n    \"subject\": \"Congratulations on Q3 Results\",\n    \"sent_at\": \"\",\n    \"message_id\": \"\",\n    \"delivery_status\": \"failed\",\n    \"error_message\": \"Explicit user approval required before sending email. Please review the draft and confirm if you would like to send this email.\",\n    \"tracking_enabled\": false\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Delivery Agent\",\n    \"timestamp\": \"2024-06-13T13:58:08.859Z\"\n  }\n}"
+}

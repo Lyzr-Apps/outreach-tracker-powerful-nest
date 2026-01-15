@@ -1,0 +1,276 @@
+{
+  "agent_name": "Content Strategist Agent",
+  "agent_id": "69695548a5272eccb326b605",
+  "agent_purpose": "recommendation",
+  "description": "Returns personalized sales content including email templates, talking points, meeting agendas, and outreach strategy recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "account_name": "string",
+      "email_templates": [
+        {
+          "template_type": "string",
+          "subject_line": "string",
+          "body": "string",
+          "personalization_notes": "string"
+        }
+      ],
+      "talking_points": [
+        {
+          "topic": "string",
+          "key_message": "string",
+          "supporting_data": "string",
+          "potential_objections": [
+            "string"
+          ]
+        }
+      ],
+      "meeting_agenda": {
+        "meeting_title": "string",
+        "duration_minutes": "number",
+        "objectives": [
+          "string"
+        ],
+        "agenda_items": [
+          {
+            "item": "string",
+            "duration_minutes": "number",
+            "notes": "string"
+          }
+        ],
+        "pre_meeting_prep": [
+          "string"
+        ],
+        "follow_up_items": [
+          "string"
+        ]
+      },
+      "content_strategy_notes": "string",
+      "recommended_approach": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "account_name": "Acme Corp",
+      "email_templates": [
+        {
+          "template_type": "introduction",
+          "subject_line": "Congratulations on Your Q3 Results & Welcome to the New CTO!",
+          "body": "Hi [Recipient Name],\n\nI wanted to reach out and congratulate the Acme Corp team on your impressive Q3 earnings beat. It\u2019s clear that your ongoing innovation is making a strong impact in your industry. I also noticed the recent appointment of your new CTO \u2013 please extend my warm welcome.\n\nGiven these exciting changes, I\u2019d love to introduce how [Your Company/Product] is helping organizations accelerate transformation and support leaders navigating growth and change like Acme Corp.\n\nWould you be open to a brief call next week to explore this further?\n\nBest regards,\n[Your Name]",
+          "personalization_notes": "Reference recent Q3 earnings beat for Acme Corp and the hiring of their new CTO to establish relevance and timeliness."
+        },
+        {
+          "template_type": "value_proposition",
+          "subject_line": "Supporting Acme Corp\u2019s Innovation Momentum: Tailored Solutions for Your Growing Team",
+          "body": "Hi [Recipient Name],\n\nWith Acme Corp\u2019s strong Q3 performance and the momentum of a new technology leader onboard, now is an exciting time to consider solutions that optimize processes and foster innovation. [Your Company/Product] enables fast-growing organizations like yours to streamline workflows, enhance cross-team collaboration, and achieve new levels of efficiency.\n\nI\u2019d be glad to share success stories of how we\u2019ve empowered other firms during periods of transformation.\n\nAre you available for a brief discussion this or next week?\n\nBest,\n[Your Name]",
+          "personalization_notes": "Tie company\u2019s strong financial results and CTO hire to the opportunity for innovation through your solutions."
+        },
+        {
+          "template_type": "follow_up",
+          "subject_line": "Next Steps After Acme Corp\u2019s Strong Q3 \u2013 Aligning with Your Technical Vision",
+          "body": "Hi [Recipient Name],\n\nI wanted to follow up on my earlier message regarding how [Your Company/Product] can support Acme Corp\u2019s continued growth, especially as your new CTO implements their strategic vision.\n\nIf you\u2019d like, I can set up a short meeting to discuss how we can tailor our solutions to your evolving needs.\n\nPlease let me know what works for your schedule. Looking forward to your reply!\n\nBest,\n[Your Name]",
+          "personalization_notes": "Emphasize alignment with new CTO\u2019s vision and sustained growth after recent results."
+        },
+        {
+          "template_type": "meeting_request",
+          "subject_line": "Quick Call to Explore Alignment with Acme Corp\u2019s New Leadership and Goals?",
+          "body": "Hi [Recipient Name],\n\nGiven Acme Corp\u2019s outstanding Q3 and recent leadership addition, this is a great moment to reassess your technology partnerships.\n\nWould you have 20-30 minutes this week or next for a discovery call? I\u2019d like to learn about your top initiatives under the new CTO and share how [Your Company/Product] could help.\n\nLooking forward to connecting,\n[Your Name]",
+          "personalization_notes": "Suggest a discovery call to connect on new leadership\u2019s priorities after Q3 results."
+        }
+      ],
+      "talking_points": [
+        {
+          "topic": "Recent Performance & Strategy",
+          "key_message": "Congratulations on Acme Corp\u2019s Q3 outperformance \u2013 a testament to your effective strategy and execution.",
+          "supporting_data": "Reference publically announced Q3 earnings results that exceeded analyst expectations (use numbers if available).",
+          "potential_objections": [
+            "We\u2019re already investing heavily in internal transformation.",
+            "Now is not the right time for new vendor discussions."
+          ]
+        },
+        {
+          "topic": "Technology Leadership Transition",
+          "key_message": "The arrival of your new CTO presents an excellent opportunity for technology-enabled innovation.",
+          "supporting_data": "Highlight the industry trend of transformative results following strategic technical leadership hires.",
+          "potential_objections": [
+            "The new CTO is still onboarding.",
+            "We\u2019re reviewing all vendor relationships at this time."
+          ]
+        },
+        {
+          "topic": "Solution Fit",
+          "key_message": "[Your Company/Product] is uniquely positioned to help fast-growing companies like Acme Corp support innovation and scaling needs.",
+          "supporting_data": "Share a relevant case study of a similar company experiencing high growth and leadership change.",
+          "potential_objections": [
+            "We have existing solutions in place.",
+            "What makes your solution different?"
+          ]
+        }
+      ],
+      "meeting_agenda": {
+        "meeting_title": "Aligning with Acme Corp\u2019s Growth: Supporting the New CTO\u2019s Vision",
+        "duration_minutes": 30,
+        "objectives": [
+          "Understand Acme Corp\u2019s strategic priorities following Q3 and leadership change",
+          "Introduce tailored solutions that support innovation and growth",
+          "Identify immediate opportunities for partnership"
+        ],
+        "agenda_items": [
+          {
+            "item": "Introductions and Acme Corp\u2019s recent milestones",
+            "duration_minutes": 5,
+            "notes": "Reference Q3 beat and new CTO hire."
+          },
+          {
+            "item": "Learn more about new technology leadership\u2019s vision and priorities",
+            "duration_minutes": 10,
+            "notes": "Tailor discovery to CTO\u2019s strategic direction."
+          },
+          {
+            "item": "Share relevant solutions and case studies",
+            "duration_minutes": 10,
+            "notes": "Emphasize value in periods of rapid growth and innovation."
+          },
+          {
+            "item": "Discuss next steps and timeline for follow-up",
+            "duration_minutes": 5,
+            "notes": "Agree on action items post-meeting."
+          }
+        ],
+        "pre_meeting_prep": [
+          "Review Acme Corp\u2019s Q3 earnings release and any statements from the new CTO.",
+          "Prepare case studies of clients with recent leadership or growth transitions.",
+          "Research competitive landscape and current technology stack based on public data."
+        ],
+        "follow_up_items": [
+          "Send tailored solution summary with use cases relevant to Acme Corp",
+          "Share references or case studies upon request",
+          "Schedule deeper technical follow-up with Acme Corp\u2019s IT or leadership team"
+        ]
+      },
+      "content_strategy_notes": "All outreach should tie back to Acme Corp\u2019s recent financial success and strategic relevance of new technology leadership. Leverage case studies of similar clients and highlight responsiveness to leadership transitions.",
+      "recommended_approach": "Lean into the positive momentum from both Q3 results and the CTO transition, positioning your solution as an accelerator for innovation during this inflection point. Focus on tailored value, reference industry best practices, and invite collaboration."
+    },
+    "metadata": {
+      "agent_name": "Content Strategist Agent",
+      "timestamp": "2024-06-10T14:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T21:05:04.457733",
+  "test_message_used": "Provide sample recommendations for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "account_name": "Acme Corp",
+      "email_templates": [
+        {
+          "template_type": "introduction",
+          "subject_line": "Congratulations on Your Q3 Results & Welcome to the New CTO!",
+          "body": "Hi [Recipient Name],\n\nI wanted to reach out and congratulate the Acme Corp team on your impressive Q3 earnings beat. It\u2019s clear that your ongoing innovation is making a strong impact in your industry. I also noticed the recent appointment of your new CTO \u2013 please extend my warm welcome.\n\nGiven these exciting changes, I\u2019d love to introduce how [Your Company/Product] is helping organizations accelerate transformation and support leaders navigating growth and change like Acme Corp.\n\nWould you be open to a brief call next week to explore this further?\n\nBest regards,\n[Your Name]",
+          "personalization_notes": "Reference recent Q3 earnings beat for Acme Corp and the hiring of their new CTO to establish relevance and timeliness."
+        },
+        {
+          "template_type": "value_proposition",
+          "subject_line": "Supporting Acme Corp\u2019s Innovation Momentum: Tailored Solutions for Your Growing Team",
+          "body": "Hi [Recipient Name],\n\nWith Acme Corp\u2019s strong Q3 performance and the momentum of a new technology leader onboard, now is an exciting time to consider solutions that optimize processes and foster innovation. [Your Company/Product] enables fast-growing organizations like yours to streamline workflows, enhance cross-team collaboration, and achieve new levels of efficiency.\n\nI\u2019d be glad to share success stories of how we\u2019ve empowered other firms during periods of transformation.\n\nAre you available for a brief discussion this or next week?\n\nBest,\n[Your Name]",
+          "personalization_notes": "Tie company\u2019s strong financial results and CTO hire to the opportunity for innovation through your solutions."
+        },
+        {
+          "template_type": "follow_up",
+          "subject_line": "Next Steps After Acme Corp\u2019s Strong Q3 \u2013 Aligning with Your Technical Vision",
+          "body": "Hi [Recipient Name],\n\nI wanted to follow up on my earlier message regarding how [Your Company/Product] can support Acme Corp\u2019s continued growth, especially as your new CTO implements their strategic vision.\n\nIf you\u2019d like, I can set up a short meeting to discuss how we can tailor our solutions to your evolving needs.\n\nPlease let me know what works for your schedule. Looking forward to your reply!\n\nBest,\n[Your Name]",
+          "personalization_notes": "Emphasize alignment with new CTO\u2019s vision and sustained growth after recent results."
+        },
+        {
+          "template_type": "meeting_request",
+          "subject_line": "Quick Call to Explore Alignment with Acme Corp\u2019s New Leadership and Goals?",
+          "body": "Hi [Recipient Name],\n\nGiven Acme Corp\u2019s outstanding Q3 and recent leadership addition, this is a great moment to reassess your technology partnerships.\n\nWould you have 20-30 minutes this week or next for a discovery call? I\u2019d like to learn about your top initiatives under the new CTO and share how [Your Company/Product] could help.\n\nLooking forward to connecting,\n[Your Name]",
+          "personalization_notes": "Suggest a discovery call to connect on new leadership\u2019s priorities after Q3 results."
+        }
+      ],
+      "talking_points": [
+        {
+          "topic": "Recent Performance & Strategy",
+          "key_message": "Congratulations on Acme Corp\u2019s Q3 outperformance \u2013 a testament to your effective strategy and execution.",
+          "supporting_data": "Reference publically announced Q3 earnings results that exceeded analyst expectations (use numbers if available).",
+          "potential_objections": [
+            "We\u2019re already investing heavily in internal transformation.",
+            "Now is not the right time for new vendor discussions."
+          ]
+        },
+        {
+          "topic": "Technology Leadership Transition",
+          "key_message": "The arrival of your new CTO presents an excellent opportunity for technology-enabled innovation.",
+          "supporting_data": "Highlight the industry trend of transformative results following strategic technical leadership hires.",
+          "potential_objections": [
+            "The new CTO is still onboarding.",
+            "We\u2019re reviewing all vendor relationships at this time."
+          ]
+        },
+        {
+          "topic": "Solution Fit",
+          "key_message": "[Your Company/Product] is uniquely positioned to help fast-growing companies like Acme Corp support innovation and scaling needs.",
+          "supporting_data": "Share a relevant case study of a similar company experiencing high growth and leadership change.",
+          "potential_objections": [
+            "We have existing solutions in place.",
+            "What makes your solution different?"
+          ]
+        }
+      ],
+      "meeting_agenda": {
+        "meeting_title": "Aligning with Acme Corp\u2019s Growth: Supporting the New CTO\u2019s Vision",
+        "duration_minutes": 30,
+        "objectives": [
+          "Understand Acme Corp\u2019s strategic priorities following Q3 and leadership change",
+          "Introduce tailored solutions that support innovation and growth",
+          "Identify immediate opportunities for partnership"
+        ],
+        "agenda_items": [
+          {
+            "item": "Introductions and Acme Corp\u2019s recent milestones",
+            "duration_minutes": 5,
+            "notes": "Reference Q3 beat and new CTO hire."
+          },
+          {
+            "item": "Learn more about new technology leadership\u2019s vision and priorities",
+            "duration_minutes": 10,
+            "notes": "Tailor discovery to CTO\u2019s strategic direction."
+          },
+          {
+            "item": "Share relevant solutions and case studies",
+            "duration_minutes": 10,
+            "notes": "Emphasize value in periods of rapid growth and innovation."
+          },
+          {
+            "item": "Discuss next steps and timeline for follow-up",
+            "duration_minutes": 5,
+            "notes": "Agree on action items post-meeting."
+          }
+        ],
+        "pre_meeting_prep": [
+          "Review Acme Corp\u2019s Q3 earnings release and any statements from the new CTO.",
+          "Prepare case studies of clients with recent leadership or growth transitions.",
+          "Research competitive landscape and current technology stack based on public data."
+        ],
+        "follow_up_items": [
+          "Send tailored solution summary with use cases relevant to Acme Corp",
+          "Share references or case studies upon request",
+          "Schedule deeper technical follow-up with Acme Corp\u2019s IT or leadership team"
+        ]
+      },
+      "content_strategy_notes": "All outreach should tie back to Acme Corp\u2019s recent financial success and strategic relevance of new technology leadership. Leverage case studies of similar clients and highlight responsiveness to leadership transitions.",
+      "recommended_approach": "Lean into the positive momentum from both Q3 results and the CTO transition, positioning your solution as an accelerator for innovation during this inflection point. Focus on tailored value, reference industry best practices, and invite collaboration."
+    },
+    "metadata": {
+      "agent_name": "Content Strategist Agent",
+      "timestamp": "2024-06-10T14:00:00Z"
+    }
+  },
+  "test_passed": true
+}
